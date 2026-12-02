@@ -4,13 +4,13 @@
 
 ## החלק 1
 
-- [מרצה](https://zoom.us/rec/play/IT2XD10A21di94wzcZVgDXWKooV19RvqtZ2imEHeDqyBJVQrPTb9oBAR-s-jTy2ZOtlGCZPcrqlSMPeP.WZn5Bbb2vlfctIrV?autoplay=true)
-- [מסך מרצה](https://zoom.us/rec/play/4CpbCgMTYs3aRAQMag0W-dWWSodTek0HnfGrf5RS_vCxByZRRFzhMnh2CmQfNJdImXzuG0H6gmy33moQ.F4cFn20RE86NLc5f?autoplay=true)
+- [מרצה](https://zoom.us/rec/play/XPtA83kiUyLjcOqPFnBiK3qbhrNkzRCs2Wrn3gLn59SVaRk7HsGfA42lOzlpXlcibWxiRRMqpuEH3_k4.iNvkPrr7cE75e-iw?autoplay=true)
+- [מסך מרצה](https://zoom.us/rec/play/olC2NzIYWASczoaXdDagBvTJRyXOf6gWSq_gOD7KT6Wu1n3hh3iEu9AUCQPmsvwW-vG_VVSTHx1hw3EQ.QH1od7lgi2TEw2zO?autoplay=true)
 
 ## החלק 2
 
-- [מרצה](https://zoom.us/rec/play/O4-v93c6VCwOhkxYicqVITe9rPdSJ2rPXo_civg_HJy_YPraA8IAvLbtdZRlk91MnVj1fmRgul8kECg-.o2TLNwuEDd9NWRBi?autoplay=true)
-- [מסך מרצה](https://zoom.us/rec/play/LzTwaf088hGqEIAJrD3kmOhtIIPXRWMpSMOXsStW1yl7QRIl82mp9NmqwYiYeK3XOfqGrbdLp2RihG26.BJHnXYJ5b4CgDumQ?autoplay=true)
+- [מרצה](https://zoom.us/rec/play/PafYNpTCZcr79ssJMFhIJ1FAXSKfusmZ_Ssj69VtXlhzXG9uwjaNi6wy0H-bAs0OTs3KSvOXffeQ4De3.5gMfHf5NZuc8n9vG?autoplay=true)
+- [מסך מרצה](https://zoom.us/rec/play/6R00R7ikIxViEnC4qO7_CwfRYwpHeqPed1jXg8t2B6XPkaYINS0KC_m8e2j3WsiLtGX0jiVYF5fxnz_G.ogd1Q_DznusYLBqh?autoplay=true)
 
 [קישור השיתוף הכולל קוד צפייה](https://zoom.us/rec/share/_0o4lksKlfOW0dKSqdqvTKLqQe7Ab8erA49s3HrL6aAKUR10AVU9TWDwpYFnij6X.tvYZAuJxEulpbt3y?pwd=DHsYdgDABw_TdOeMaQAAHgAAAAyQDt8IBosXt2xm96_3T3ovsomKQPAMcc3sZUaaAD4f_E7O1fZM7liatQ3B9AQwMDAwMDQ)
 

@@ -1,7 +1,7 @@
 # הקלטות השיעור — 11.11.26
 
-- [מרצה](https://zoom.us/rec/play/EU-h62yHB5_PfNaKkeDD4NHUMJ-yluQ5JS3ecVwyFeJKSa6U8_aAPq9X0Ii19P2ahbltCOexgoKG4TE.GtxtB7DDx_mA0gUZ?autoplay=true)
-- [מסך מרצה](https://zoom.us/rec/play/4AiAElOIOMWz_huTOX9FKT1T5GuPCCkoXvyp4_xrObPHkGVhCxRwtW_07qVG4bIwgPSgiYVN_ehMVEzn.OmxjqayXxmP6HRO_?autoplay=true)
+- [מרצה](https://zoom.us/rec/play/E53NzznoN6hZZtuLPOWYtRPHB6JawCTW-EiRgWlV_v3Zn4Ql5VqqSRxHE6cz_5qUGlBKCAknAJKnonw.Hn0VhHTF2e1QVRyT?autoplay=true)
+- [מסך מרצה](https://zoom.us/rec/play/Bxcf1syn12Tj7H_6WlSFZtjWspPkyY6VrsYN8AiF8G9BdtFqJ9Y-kjhX61APX80000-LXZ3ErRTnRJE_.2J3VKuhmOf5hsKIb?autoplay=true)
 
 [קישור השיתוף הכולל קוד צפייה](https://zoom.us/rec/share/M8KiWcKhnzKIjHj9mNIC78qDAv20Mr88SC0MCfFC4zR3IZi0ZSmO4nhyAeJ_n0Hc.8JiV6C97RZmy4y43?pwd=DNxtTvrk765cGkFdmAAAHgAAANqGwNjHVlLtPG83JNbya_H4U1xWd6DT3aKnzUXNmnMf-bso2hBA8YQMoxzVemIwMDAwMDQ)
 
