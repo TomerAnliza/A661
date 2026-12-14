@@ -12,6 +12,10 @@
 - פרויקט הספרייה, גרסה 2 עם הספרייה Pydantic: [דף הפרויקט](OOP_pairs_project_v2.pdf) · [מסמך לעריכה](OOP_pairs_project_v2.docx) · [תוכן לקריאה](OOP_pairs_project_v2.md).
 - הגשה במערכת: [מטלת ההגשה בכיתה](https://classroom.google.com/c/ODI2NjU4MjM2Nzcw/a/OTAzMzk0MjE3MDIy/details).
 
+## פתרון לדוגמה
+
+- הפתרון המלא לפרויקט הספרייה: [קוד והוראות הרצה](library_solution/README.md) · [הורדת הפתרון כקובץ ZIP](library_solution.zip).
+
 ## הקלטה
 
 לצפייה בהקלטה ובמצב העיבוד: [קישורי ההקלטה](recordings.md).

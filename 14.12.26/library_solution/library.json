@@ -1,0 +1,995 @@
+{
+  "books": [
+    {
+      "isbn": "9780132350884",
+      "title": "Clean Code",
+      "author": "Robert Martin",
+      "pages": 464,
+      "category": "science",
+      "is_available": false
+    },
+    {
+      "isbn": "9780009001017",
+      "title": "הספרייה השכונתית",
+      "author": "יעל גבע",
+      "pages": 412,
+      "category": "fiction",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009001024",
+      "title": "תצפיות בכוכבים למתחילים",
+      "author": "אורי לביא",
+      "pages": 212,
+      "category": "science",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009001031",
+      "title": "תולדות הדפוס והספר",
+      "author": "נעמי שחר",
+      "pages": 464,
+      "category": "history",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000010",
+      "title": "המאפייה ברחוב השקמים",
+      "author": "יעל גבע",
+      "pages": 157,
+      "category": "fiction",
+      "is_available": false
+    },
+    {
+      "isbn": "9780009000027",
+      "title": "הנסיעה הראשונה ברכבת",
+      "author": "אורי לביא",
+      "pages": 194,
+      "category": "fiction",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000034",
+      "title": "החתול שידע יותר מדי",
+      "author": "נעמי שחר",
+      "pages": 231,
+      "category": "fiction",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000041",
+      "title": "תעלומת המפתח הכחול",
+      "author": "עידו ברק",
+      "pages": 268,
+      "category": "fiction",
+      "is_available": false
+    },
+    {
+      "isbn": "9780009000058",
+      "title": "הספרייה שבקצה הרחוב",
+      "author": "תמר אלון",
+      "pages": 305,
+      "category": "fiction",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000065",
+      "title": "טיול אל שמורת הטבע",
+      "author": "רוני הדר",
+      "pages": 342,
+      "category": "fiction",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000072",
+      "title": "מכתבים מהעיר החדשה",
+      "author": "מיכל ארז",
+      "pages": 379,
+      "category": "fiction",
+      "is_available": false
+    },
+    {
+      "isbn": "9780009000089",
+      "title": "השעון שעצר ביום שלישי",
+      "author": "גיל נבון",
+      "pages": 416,
+      "category": "fiction",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000096",
+      "title": "הבלשית מרחוב השקמים",
+      "author": "אלה רז",
+      "pages": 453,
+      "category": "fiction",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000102",
+      "title": "התעלומה ליד מגדל המים",
+      "author": "נועם פלג",
+      "pages": 490,
+      "category": "fiction",
+      "is_available": false
+    },
+    {
+      "isbn": "9780009000119",
+      "title": "הספרן שאיבד את המפתח",
+      "author": "Maya Rivers",
+      "pages": 527,
+      "category": "fiction",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000126",
+      "title": "חנות המחברות של נעמי",
+      "author": "Oliver Reed",
+      "pages": 564,
+      "category": "fiction",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000133",
+      "title": "ביקור במוזיאון המדע",
+      "author": "Lena Brooks",
+      "pages": 601,
+      "category": "fiction",
+      "is_available": false
+    },
+    {
+      "isbn": "9780009000140",
+      "title": "הנערה שהכינה מפת כוכבים",
+      "author": "Theo Stone",
+      "pages": 638,
+      "category": "fiction",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000157",
+      "title": "הגינה הקהילתית הראשונה",
+      "author": "Nora Fields",
+      "pages": 675,
+      "category": "fiction",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000164",
+      "title": "הרפתקה על ארבעה גלגלים",
+      "author": "יעל גבע",
+      "pages": 712,
+      "category": "fiction",
+      "is_available": false
+    },
+    {
+      "isbn": "9780009000171",
+      "title": "הכלב שהציל את הקיץ",
+      "author": "אורי לביא",
+      "pages": 148,
+      "category": "fiction",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000188",
+      "title": "השכונה שעל הגבעה",
+      "author": "נעמי שחר",
+      "pages": 185,
+      "category": "fiction",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000195",
+      "title": "הגשר מעל הנחל",
+      "author": "עידו ברק",
+      "pages": 222,
+      "category": "fiction",
+      "is_available": false
+    },
+    {
+      "isbn": "9780009000201",
+      "title": "המסע האחרון של ספינת הנייר",
+      "author": "תמר אלון",
+      "pages": 259,
+      "category": "fiction",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000218",
+      "title": "תעלומת העוגייה האחרונה",
+      "author": "רוני הדר",
+      "pages": 296,
+      "category": "fiction",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000225",
+      "title": "השכן שתמיד עזר",
+      "author": "מיכל ארז",
+      "pages": 333,
+      "category": "fiction",
+      "is_available": false
+    },
+    {
+      "isbn": "9780009000232",
+      "title": "היער שמחליף צבעים",
+      "author": "גיל נבון",
+      "pages": 370,
+      "category": "fiction",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000249",
+      "title": "משחק השחמט של המלכה",
+      "author": "אלה רז",
+      "pages": 407,
+      "category": "fiction",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000256",
+      "title": "שלושה חברים ומפה אחת",
+      "author": "נועם פלג",
+      "pages": 444,
+      "category": "fiction",
+      "is_available": false
+    },
+    {
+      "isbn": "9780009000263",
+      "title": "האור בחלון מספר שבע",
+      "author": "Maya Rivers",
+      "pages": 481,
+      "category": "fiction",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000270",
+      "title": "החופשה שהפכה להרפתקה",
+      "author": "Oliver Reed",
+      "pages": 518,
+      "category": "fiction",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000287",
+      "title": "הסוד שמתחת למגרש",
+      "author": "Lena Brooks",
+      "pages": 555,
+      "category": "fiction",
+      "is_available": false
+    },
+    {
+      "isbn": "9780009000294",
+      "title": "המנגינה שאיש לא זכר",
+      "author": "Theo Stone",
+      "pages": 592,
+      "category": "fiction",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000300",
+      "title": "הדלת בקומה השלוש עשרה",
+      "author": "Nora Fields",
+      "pages": 629,
+      "category": "fiction",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000317",
+      "title": "החנות לתיקון מטריות",
+      "author": "יעל גבע",
+      "pages": 666,
+      "category": "fiction",
+      "is_available": false
+    },
+    {
+      "isbn": "9780009000324",
+      "title": "המכתב שלא נשלח",
+      "author": "אורי לביא",
+      "pages": 703,
+      "category": "fiction",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000331",
+      "title": "סדנת התיקונים של סבא",
+      "author": "נעמי שחר",
+      "pages": 139,
+      "category": "fiction",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000348",
+      "title": "סיפורו של גיבור בטעות",
+      "author": "עידו ברק",
+      "pages": 176,
+      "category": "fiction",
+      "is_available": false
+    },
+    {
+      "isbn": "9780009000355",
+      "title": "החבר שביקש סליחה",
+      "author": "תמר אלון",
+      "pages": 213,
+      "category": "fiction",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000362",
+      "title": "The Neighborhood Bookshop",
+      "author": "רוני הדר",
+      "pages": 250,
+      "category": "fiction",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000379",
+      "title": "A Visit to the Community Garden",
+      "author": "מיכל ארז",
+      "pages": 287,
+      "category": "fiction",
+      "is_available": false
+    },
+    {
+      "isbn": "9780009000386",
+      "title": "The Train to the New Library",
+      "author": "גיל נבון",
+      "pages": 324,
+      "category": "fiction",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000393",
+      "title": "The School Robotics Project",
+      "author": "אלה רז",
+      "pages": 361,
+      "category": "fiction",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000409",
+      "title": "The Paper Bridge Project",
+      "author": "נועם פלג",
+      "pages": 398,
+      "category": "fiction",
+      "is_available": false
+    },
+    {
+      "isbn": "9780009000416",
+      "title": "פייתון דרך משחקים",
+      "author": "Maya Rivers",
+      "pages": 435,
+      "category": "science",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000423",
+      "title": "בינה מלאכותית במטבח",
+      "author": "Oliver Reed",
+      "pages": 472,
+      "category": "science",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000430",
+      "title": "איך מלמדים רובוט למיין",
+      "author": "Lena Brooks",
+      "pages": 509,
+      "category": "science",
+      "is_available": false
+    },
+    {
+      "isbn": "9780009000447",
+      "title": "מסע בתוך המחשב",
+      "author": "Theo Stone",
+      "pages": 546,
+      "category": "science",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000454",
+      "title": "למה השמיים כחולים",
+      "author": "Nora Fields",
+      "pages": 583,
+      "category": "science",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000461",
+      "title": "הפיזיקה של כדורגל",
+      "author": "יעל גבע",
+      "pages": 620,
+      "category": "science",
+      "is_available": false
+    },
+    {
+      "isbn": "9780009000478",
+      "title": "מתמטיקה עם פיצה",
+      "author": "אורי לביא",
+      "pages": 657,
+      "category": "science",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000485",
+      "title": "כוכבים בלי טלסקופ",
+      "author": "נעמי שחר",
+      "pages": 694,
+      "category": "science",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000492",
+      "title": "המספרים שמסתתרים בטבע",
+      "author": "עידו ברק",
+      "pages": 130,
+      "category": "science",
+      "is_available": false
+    },
+    {
+      "isbn": "9780009000508",
+      "title": "הכימיה של עוגת שוקולד",
+      "author": "תמר אלון",
+      "pages": 167,
+      "category": "science",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000515",
+      "title": "חיים בטיפת מים",
+      "author": "רוני הדר",
+      "pages": 204,
+      "category": "science",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000522",
+      "title": "המוח בזמן שאנחנו ישנים",
+      "author": "מיכל ארז",
+      "pages": 241,
+      "category": "science",
+      "is_available": false
+    },
+    {
+      "isbn": "9780009000539",
+      "title": "חידות לוגיקה להפסקת קפה",
+      "author": "גיל נבון",
+      "pages": 278,
+      "category": "science",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000546",
+      "title": "אלגוריתמים בדרך לבית הספר",
+      "author": "אלה רז",
+      "pages": 315,
+      "category": "science",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000553",
+      "title": "איך האינטרנט מוצא אותך",
+      "author": "נועם פלג",
+      "pages": 352,
+      "category": "science",
+      "is_available": false
+    },
+    {
+      "isbn": "9780009000560",
+      "title": "סודות החשמל בבית",
+      "author": "Maya Rivers",
+      "pages": 389,
+      "category": "science",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000577",
+      "title": "מכונות שלומדות מטעויות",
+      "author": "Oliver Reed",
+      "pages": 426,
+      "category": "science",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000584",
+      "title": "פייתון לחוקרי חלל צעירים",
+      "author": "Lena Brooks",
+      "pages": 463,
+      "category": "science",
+      "is_available": false
+    },
+    {
+      "isbn": "9780009000591",
+      "title": "האוקיינוס שמתחת לרגליים",
+      "author": "Theo Stone",
+      "pages": 500,
+      "category": "science",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000607",
+      "title": "מדע מאחורי ניסויים פשוטים",
+      "author": "Nora Fields",
+      "pages": 537,
+      "category": "science",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000614",
+      "title": "הסתברות עם קוביות וקלפים",
+      "author": "יעל גבע",
+      "pages": 574,
+      "category": "science",
+      "is_available": false
+    },
+    {
+      "isbn": "9780009000621",
+      "title": "מסע אל מרכז האטום",
+      "author": "אורי לביא",
+      "pages": 611,
+      "category": "science",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000638",
+      "title": "רובוטיקה מקרטון וחוטים",
+      "author": "נעמי שחר",
+      "pages": 648,
+      "category": "science",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000645",
+      "title": "גנים ומה שביניהם",
+      "author": "עידו ברק",
+      "pages": 685,
+      "category": "science",
+      "is_available": false
+    },
+    {
+      "isbn": "9780009000652",
+      "title": "המתמטיקה של שחמט",
+      "author": "תמר אלון",
+      "pages": 121,
+      "category": "science",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000669",
+      "title": "מזג אוויר בבקבוק",
+      "author": "רוני הדר",
+      "pages": 158,
+      "category": "science",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000676",
+      "title": "מהירות האור בדרך הביתה",
+      "author": "מיכל ארז",
+      "pages": 195,
+      "category": "science",
+      "is_available": false
+    },
+    {
+      "isbn": "9780009000683",
+      "title": "איך בונים משחק מחשב",
+      "author": "גיל נבון",
+      "pages": 232,
+      "category": "science",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000690",
+      "title": "צלילים שאפשר לראות",
+      "author": "אלה רז",
+      "pages": 269,
+      "category": "science",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000706",
+      "title": "אנרגיה מהשמש בחצר",
+      "author": "נועם פלג",
+      "pages": 306,
+      "category": "science",
+      "is_available": false
+    },
+    {
+      "isbn": "9780009000713",
+      "title": "Data Science with Sandwiches",
+      "author": "Maya Rivers",
+      "pages": 343,
+      "category": "science",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000720",
+      "title": "Tiny Experiments, Big Questions",
+      "author": "Oliver Reed",
+      "pages": 380,
+      "category": "science",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000737",
+      "title": "A Friendly Guide to Neural Networks",
+      "author": "Lena Brooks",
+      "pages": 417,
+      "category": "science",
+      "is_available": false
+    },
+    {
+      "isbn": "9780009000744",
+      "title": "Debugging the Universe",
+      "author": "Theo Stone",
+      "pages": 454,
+      "category": "science",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000751",
+      "title": "The Everyday Quantum Lab",
+      "author": "Nora Fields",
+      "pages": 491,
+      "category": "science",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000768",
+      "title": "יום בשוק של רומא העתיקה",
+      "author": "יעל גבע",
+      "pages": 528,
+      "category": "history",
+      "is_available": false
+    },
+    {
+      "isbn": "9780009000775",
+      "title": "מסע לאורך דרך המשי",
+      "author": "אורי לביא",
+      "pages": 565,
+      "category": "history",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000782",
+      "title": "סיפורים מחומות ירושלים",
+      "author": "נעמי שחר",
+      "pages": 602,
+      "category": "history",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000799",
+      "title": "איך נולדו הערים",
+      "author": "עידו ברק",
+      "pages": 639,
+      "category": "history",
+      "is_available": false
+    },
+    {
+      "isbn": "9780009000805",
+      "title": "מפות ששינו את העולם",
+      "author": "תמר אלון",
+      "pages": 676,
+      "category": "history",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000812",
+      "title": "ההיסטוריה של ארוחת הבוקר",
+      "author": "רוני הדר",
+      "pages": 713,
+      "category": "history",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000829",
+      "title": "מכתבים מספינה עתיקה",
+      "author": "מיכל ארז",
+      "pages": 149,
+      "category": "history",
+      "is_available": false
+    },
+    {
+      "isbn": "9780009000836",
+      "title": "המרוץ הראשון אל הקוטב",
+      "author": "גיל נבון",
+      "pages": 186,
+      "category": "history",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000843",
+      "title": "בתי הקפה של פעם",
+      "author": "אלה רז",
+      "pages": 223,
+      "category": "history",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000850",
+      "title": "מהמטבע הראשון לארנק הדיגיטלי",
+      "author": "נועם פלג",
+      "pages": 260,
+      "category": "history",
+      "is_available": false
+    },
+    {
+      "isbn": "9780009000867",
+      "title": "סודות הדפוס והנייר",
+      "author": "Maya Rivers",
+      "pages": 297,
+      "category": "history",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000874",
+      "title": "הרכבת שחיברה בין ערים",
+      "author": "Oliver Reed",
+      "pages": 334,
+      "category": "history",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000881",
+      "title": "נשים ששינו את המדע",
+      "author": "Lena Brooks",
+      "pages": 371,
+      "category": "history",
+      "is_available": false
+    },
+    {
+      "isbn": "9780009000898",
+      "title": "מסע בעקבות מגלי היבשות",
+      "author": "Theo Stone",
+      "pages": 408,
+      "category": "history",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000904",
+      "title": "ההיסטוריה של משחקי הקופסה",
+      "author": "Nora Fields",
+      "pages": 445,
+      "category": "history",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000911",
+      "title": "איך מדדו זמן לפני השעון",
+      "author": "יעל גבע",
+      "pages": 482,
+      "category": "history",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000928",
+      "title": "החיים לצד הנילוס",
+      "author": "אורי לביא",
+      "pages": 519,
+      "category": "history",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000935",
+      "title": "תולדות המוזיקה ברחוב",
+      "author": "נעמי שחר",
+      "pages": 556,
+      "category": "history",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000942",
+      "title": "המסע של תפוח האדמה",
+      "author": "עידו ברק",
+      "pages": 593,
+      "category": "history",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000959",
+      "title": "היסטוריה של המצאות קטנות",
+      "author": "תמר אלון",
+      "pages": 630,
+      "category": "history",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000966",
+      "title": "גלויות מהעיר הישנה",
+      "author": "רוני הדר",
+      "pages": 667,
+      "category": "history",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000973",
+      "title": "A History of Ordinary Tuesdays",
+      "author": "מיכל ארז",
+      "pages": 704,
+      "category": "history",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000980",
+      "title": "The World Before Wi-Fi",
+      "author": "גיל נבון",
+      "pages": 140,
+      "category": "history",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009000997",
+      "title": "Markets, Maps and Mariners",
+      "author": "אלה רז",
+      "pages": 177,
+      "category": "history",
+      "is_available": true
+    },
+    {
+      "isbn": "9780009001000",
+      "title": "One Hundred Years of Bicycles",
+      "author": "נועם פלג",
+      "pages": 214,
+      "category": "history",
+      "is_available": true
+    }
+  ],
+  "users": [
+    {
+      "user_id": "u1",
+      "name": "Dana",
+      "borrowed_isbns": [
+        "9780132350884"
+      ]
+    },
+    {
+      "user_id": "u2",
+      "name": "Noa",
+      "borrowed_isbns": []
+    },
+    {
+      "user_id": "u3",
+      "name": "מאיה לוי",
+      "borrowed_isbns": []
+    },
+    {
+      "user_id": "u4",
+      "name": "איתן ברק",
+      "borrowed_isbns": [
+        "9780009000010"
+      ]
+    },
+    {
+      "user_id": "u5",
+      "name": "שירה רוזן",
+      "borrowed_isbns": [
+        "9780009000041",
+        "9780009000072"
+      ]
+    },
+    {
+      "user_id": "u6",
+      "name": "איתי כהן",
+      "borrowed_isbns": [
+        "9780009000102",
+        "9780009000133",
+        "9780009000164"
+      ]
+    },
+    {
+      "user_id": "u7",
+      "name": "תמר הדר",
+      "borrowed_isbns": []
+    },
+    {
+      "user_id": "u8",
+      "name": "יואב גבע",
+      "borrowed_isbns": [
+        "9780009000195"
+      ]
+    },
+    {
+      "user_id": "u9",
+      "name": "ליה אלון",
+      "borrowed_isbns": [
+        "9780009000225",
+        "9780009000256"
+      ]
+    },
+    {
+      "user_id": "u10",
+      "name": "אורי שחר",
+      "borrowed_isbns": [
+        "9780009000287",
+        "9780009000317",
+        "9780009000348"
+      ]
+    },
+    {
+      "user_id": "u11",
+      "name": "נועה פלג",
+      "borrowed_isbns": []
+    },
+    {
+      "user_id": "u12",
+      "name": "רועי נבון",
+      "borrowed_isbns": [
+        "9780009000379"
+      ]
+    },
+    {
+      "user_id": "u13",
+      "name": "אלה ארז",
+      "borrowed_isbns": [
+        "9780009000409",
+        "9780009000430"
+      ]
+    },
+    {
+      "user_id": "u14",
+      "name": "דניאל רז",
+      "borrowed_isbns": [
+        "9780009000461",
+        "9780009000492",
+        "9780009000522"
+      ]
+    },
+    {
+      "user_id": "u15",
+      "name": "מיכל לביא",
+      "borrowed_isbns": []
+    },
+    {
+      "user_id": "u16",
+      "name": "עידו סלע",
+      "borrowed_isbns": [
+        "9780009000553"
+      ]
+    },
+    {
+      "user_id": "u17",
+      "name": "יעל קדם",
+      "borrowed_isbns": [
+        "9780009000584",
+        "9780009000614"
+      ]
+    },
+    {
+      "user_id": "u18",
+      "name": "אדם כרמל",
+      "borrowed_isbns": [
+        "9780009000645",
+        "9780009000676",
+        "9780009000706"
+      ]
+    },
+    {
+      "user_id": "u19",
+      "name": "נעמי דגן",
+      "borrowed_isbns": []
+    },
+    {
+      "user_id": "u20",
+      "name": "גיא אופק",
+      "borrowed_isbns": [
+        "9780009000737"
+      ]
+    },
+    {
+      "user_id": "u21",
+      "name": "רוני שקד",
+      "borrowed_isbns": [
+        "9780009000768",
+        "9780009000799"
+      ]
+    },
+    {
+      "user_id": "u22",
+      "name": "אלכס גולן",
+      "borrowed_isbns": [
+        "9780009000829",
+        "9780009000850",
+        "9780009000881"
+      ]
+    }
+  ]
+}
