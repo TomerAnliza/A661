@@ -1,11 +1,9 @@
-# הקלטות השיעור — 14.12.26
+# הקלטות השיעור — 14.12.2026
 
-הקלטת השיעור עדיין בתהליך יצירה בזום. הצפייה תתאפשר לאחר סיום העיבוד.
+- לצפייה במרצה: [מרצה](https://zoom.us/rec/play/tWNPDIoO_waLvCysIZJVo7vjpgLSkwbrI5b1DjmOpxiKrePzclP71ny4j17UcJYmHiqv8u4Q_c3F_euW.UJfUvtTCSTaxskma?autoplay=true)
+- לצפייה במסך ההדגמה: [מסך הדגמה](https://zoom.us/rec/play/GHA3edFzHXIxFndRivvk57otX3TlEI_vhmgjMajk_grDzbvcd6VmGDoioqpNguMDRqyH7Ygdbjk1Di8c.Jrrc64MXR1f3mCKJ?autoplay=true)
+- לפתיחת ההקלטה עם קוד מוטמע: [קישור השיתוף המקורי](https://zoom.us/rec/share/9AO_iJ0utaR74OHZUQzuNdIPHbH7RLg04txYqahg-VGCMz8lWLODjz4-cQ8NFBDH.Z9V2Ka8r-1J3jJeB?pwd=DEdwFCAxBy5ciS6AoAAAHgAAACKyk1HT19LSXEzJPaDhKd_dlL9Q_zyJaDVhQmpeG5_Z9B2xeDVLkjVda5ILmgMwMDAwMDQ)
 
-[קישור השיעור בזום — זמין לאחר סיום העיבוד](https://zoom.us/rec/share/1yhFWvSO4E5We4zsa0Qh-e38R3p4ZXmnthb2-ofbaF9yzCU1ZQX7QoI0O9zzbOz_.2uLb0sT27YVRG_Nb?pwd=DK2-y4xIkE_gtP0tLwAAHgAAAOXKeTwpQyJ_qHLYUyN4SCTWE_EJ5fBtl5IGmvv96sg_SsVngo_AbNuSfjXm6FUwMDAwMDQ)
+קוד הגישה להקלטה: `T1S9Q4`
 
-הקישור כולל קוד גישה מוטמע. אם מופיעה בקשה לקוד, השתמשו בקוד שלהלן.
-
-קוד גישה לצפייה: `T1S9Q4`
-
-לאחר סיום העיבוד יושלמו קישורים נפרדים למרצה ולמסך המרצה (המסך המשותף).
+הקישורים הישירים עשויים לבקש את קוד הגישה המופיע למעלה.
