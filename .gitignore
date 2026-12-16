@@ -3,6 +3,9 @@
 /by_topic/functions/
 /python_course_decks/
 
+# Instructor's live-coding examples stay local.
+/16.12.26/Threading_Examples/
+
 # Keynote presentations stay local.
 *.[kK][eE][yY]
 
