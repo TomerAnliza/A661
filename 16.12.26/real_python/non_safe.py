@@ -1,6 +1,7 @@
 import threading
 import time
 
+
 # Provided for you: the slow seat-map lookup.
 # You don't need to change it.
 def _check_seat_map():
