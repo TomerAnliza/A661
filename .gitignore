@@ -5,12 +5,32 @@
 
 # Instructor's live-coding examples stay local.
 /16.12.26/Threading_Examples/
+/21.12.26/Async_Examples/
+/30.11.26/OOP_Examples/
+
+# Additional local materials excluded from the December 21 publication.
+/02.12.26/OOP_pairs_project.docx
+/02.12.26/OOP_pairs_project.md
+/02.12.26/OOP_pairs_project_v2.docx
+/02.12.26/OOP_pairs_project_v2.md
+/02.12.26/library_project_v2_solution/
+/02.12.26/oop_pairs_project.ipynb
+/02.12.26/oop_pairs_project_v1_solution.ipynb
+/02.12.26/pydantic-lesson-2.pptx
+/21.12.26/.gitignore
+/21.12.26/async_io_solution.py
+/21.12.26/asyncio_exercises_solution.ipynb
+/21.12.26/תרגילי asyncio מגנרטורים ועד תורים – שאלות ותרגילים עם פתרונות.pdf
+/25.11.26/image.png
+/30.11.26/עקרונות SOLID.pdf
+/30.11.26/עקרונות SOLID.pptx
+מקורות החומרים.json
 
 # Keynote presentations stay local.
 *.[kK][eE][yY]
 
 # Local agent configuration and generated presentation assets.
-/.claude/
+.claude/
 /.vscode/
 /.playwright-mcp/
 /.presentation-build/
