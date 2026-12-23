@@ -1,0 +1,33 @@
+[project]
+name = "people-demo"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "aiosqlite>=0.22.1",
+    "pydantic-settings>=2.16.4",
+    "sqlalchemy[asyncio]>=2.1.10",
+]
+
+[project.scripts]
+main = "app.main:run"
+
+[build-system]
+requires = ["uv_build>=0.12.13,<0.13"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "app"
+module-root = ""
+
+[dependency-groups]
+dev = [
+    "poethepoet>=0.49.0",
+]
+
+# uv add --dev poethepoet
+# uv run poe settings
+# uv run poe settings-env
+[tool.poe.tasks]
+settings = "python settings_plain.py"
+settings-env = { cmd = "python settings_plain.py", env = { DB_HOST = "localhost", DB_PORT = "5432" } }
+reset = { shell = "rm -f people.db" }
