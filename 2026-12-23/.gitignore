@@ -1,0 +1,48 @@
+# Publish only selected lesson materials and files already in Git.
+*
+
+# Keep parent directories available for the selected files.
+!/sqlalchemy/
+!/sqlalchemy/people-demo/
+!/sqlalchemy/people-demo/app/
+!/sqlalchemy/people-demo/app/db/
+!/sqlalchemy/people-demo/app/models/
+!/sqlalchemy/people-demo/app/repositories/
+!/sqlalchemy/people-demo/app/services/
+
+# Selected presentation, college resources, indexes, and existing examples.
+!/.gitignore
+!/Python MySQL Create Database.html
+!/Python MySQL Create Database.webloc
+!/Python MySQL Create Table.html
+!/Python MySQL Create Table.webloc
+!/Python MySQL Join.html
+!/Python MySQL Join.webloc
+!/Python MySQL.html
+!/Python MySQL.webloc
+!/README.md
+!/SQL UPDATE Statement.html
+!/SQL UPDATE Statement.webloc
+!/recordings.md
+!/sqlalchemy/people-demo/.env.example
+!/sqlalchemy/people-demo/.gitignore
+!/sqlalchemy/people-demo/app/__init__.py
+!/sqlalchemy/people-demo/app/db/__init__.py
+!/sqlalchemy/people-demo/app/db/base.py
+!/sqlalchemy/people-demo/app/db/session.py
+!/sqlalchemy/people-demo/app/main.py
+!/sqlalchemy/people-demo/app/models/__init__.py
+!/sqlalchemy/people-demo/app/models/order.py
+!/sqlalchemy/people-demo/app/models/person.py
+!/sqlalchemy/people-demo/app/repositories/__init__.py
+!/sqlalchemy/people-demo/app/repositories/orders.py
+!/sqlalchemy/people-demo/app/repositories/people.py
+!/sqlalchemy/people-demo/app/services/__init__.py
+!/sqlalchemy/people-demo/app/services/orders.py
+!/sqlalchemy/people-demo/app/services/people.py
+!/sqlalchemy/people-demo/app/settings.py
+!/sqlalchemy/people-demo/pyproject.toml
+!/sqlalchemy/people-demo/session_demo.py
+!/sqlalchemy/people-demo/settings_plain.py
+!/sqlalchemy/people-demo/uv.lock
+!/עבודה עם SQLAlchemy.pdf
