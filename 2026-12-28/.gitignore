@@ -10,3 +10,13 @@
 
 # Student PDF presentation.
 !/Computer Networking in Practice.pdf
+
+# Lesson Python project and recording links.
+!/.python-version
+!/README.md
+!/pyproject.toml
+!/uv.lock
+!/recordings.md
+!/src/
+!/src/httpx_demo/
+!/src/httpx_demo/*.py
