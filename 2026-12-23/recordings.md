@@ -1,9 +1,9 @@
 # הקלטות השיעור — 23.12.2026
 
-ההקלטה עדיין בעיבוד ב־Zoom. הצפייה תהיה זמינה לאחר סיום העיבוד.
+- לצפייה במרצה: [מרצה](https://zoom.us/rec/play/op57UuQZBRByFRzgjSdJn3sAaErVXX2w9PAnIiSbm5mucfhUCGs52rxXgMksCNbS4vRCF_OH4wGObaZU.S1B57CRxX3u8Fc19?autoplay=true)
+- לצפייה במסך ההדגמה: [מסך הדגמה](https://zoom.us/rec/play/QzHggHv0mT6eX3mk53pNxzaozlAgauErb6jryVdf9DBW_xv5CeH6r7r_qgF8HA2f_IhZRZq5bi20X3IQ.SPvMkWKAeRo_xYOX?autoplay=true)
+- לפתיחה עם קוד הצפייה המוטמע: [קישור השיתוף המקורי](https://zoom.us/rec/share/Nrdo7KZu2hpLgR1luDlta6ACXHm4QbQ5MItmuPPhRX_JW7yfjI-ic7NMeFiC2HkH.8bOSNmFx6auKLvJB?pwd=DP_iwznCyhFW4oWI4AAAHgAAAP26aik_qCu7MWlnQBPgf2d_SMRAGPfOSbbXnoeoT7tLsoARkREXpmwJBRtuB-8wMDAwMDQ)
 
-- לפתיחת ההקלטה: [קישור השיתוף המקורי](https://zoom.us/rec/share/oriVUsixw1tcW6Fv7pfLXS-S4q17wBJ_uZ8xqMtQSqpicqObI5nYd2DWs0LK6XZ3.vLTimfQO7VlR4AoH?pwd=DDIIekhe4uEJOKEligAAHgAAAFxa8UHa9wfN7c71qomxvyJM-pcLF5Wpb01krZB_6_m7P9AEsHZMTNXe27rIVx0wMDAwMDQ)
+קוד הצפייה: `m26pDM`
 
-קוד צפייה: `m26pDM`
-
-לאחר סיום העיבוד יתווספו קישורים נפרדים למרצה ולמסך ההדגמה.
+הקישורים הישירים למרצה ולמסך ההדגמה עשויים לבקש את קוד הצפייה שמופיע למעלה.
