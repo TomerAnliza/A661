@@ -1,0 +1,12 @@
+# Local lesson preparation and personal working files.
+*
+!/.gitignore
+!/demo.py
+
+# Exact college-source files will be listed below after download.
+!/04 - Intro to Computer Networking.pptx
+!/Introduction to APIs - How Applications Talk to Each Other.pptx
+!/Introduction to HTTP.pptx
+
+# Student PDF presentation.
+!/Computer Networking in Practice.pdf
