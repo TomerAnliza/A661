@@ -1,0 +1,20 @@
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Grade</th>
+    <th>Result</th>
+  </tr>
+  {% for id, name, grade in students %}
+    <tr>
+      <td>{{ name }}</td>
+      <td>{{ grade }}</td>
+      <td>
+        {% if grade >= 60 %}
+          Passed
+        {% else %}
+          Failed
+        {% endif %}
+      </td>
+    </tr>
+  {% endfor %}
+</table>
