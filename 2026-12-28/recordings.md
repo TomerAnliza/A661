@@ -1,9 +1,11 @@
-# הקלטות השיעור — 28.12.2026
+# הקלטת השיעור — 28.12.2026
 
-ההקלטה עדיין בעיבוד בזום. הצפייה תהיה זמינה לאחר סיום העיבוד.
+קורס A661 — מפתחות AI.
 
-- לפתיחת ההקלטה: [קישור השיתוף המקורי](https://zoom.us/rec/share/si5e56ePZGvEYrv00uHaFgV14ezD265GLKx_xKtXgFyuQ3j7Sdpun56ggZ5dtuhu.-vzk__INeWS2UCAL?pwd=DG-rRmg88F29-viMTAAAHgAAALm2-485YRC5yDUv-ET0NOjAgT5JVkXKNYt4x0P7b_EM4jt42zZ8-VrnVDH3iMMwMDAwMDQ)
+- צפייה ב[מרצה — תצוגת הדובר](https://zoom.us/rec/play/72Q9J9pogCoFZuzeWEvtMVFdtObkkLmrPH5KZCTZJgISBUBrQKa_AJ_PSfagf1nRvLpyzER1jkBTFQg.qy1GzmHV6R5FM-zM?autoplay=true).
+- צפייה ב[מסך ההדגמה — שיתוף המסך](https://zoom.us/rec/play/qDD3d6P5ZJliA7cO6sV0WmwsPqRxhjrcKeKsKo_1hWKUCJdD2lB1ac2BPtxdyaMumsmwtoMrRJgzCqwe.86jliqPbGXDScgoe?autoplay=true).
+- צפייה דרך [קישור השיתוף המקורי](https://zoom.us/rec/share/bClfRHPQlqZixqGqL7N5aGSh9Vgie6rVPXq4J6JXJDcfF-uDEqIKHYEvdIYtMtpw.kAGFO7bDEKTxC4PA?pwd=DMWDtIsRC9I4_ZxffAAAHgAAAPMI9ZXt3NJd29C-GQfX5q_SMyb8_96hzvLOpcbrMjF_TRlUrIECUalRb2DreMcwMDAwMDQ).
 
-קוד הצפייה: `B7m++J`
+קוד הצפייה: `B7m++J`.
 
-לאחר סיום העיבוד יתווספו קישורים נפרדים למרצה ולמסך ההדגמה.
+לצפייה ישירה עשויה להופיע בקשה להזנת קוד הצפייה.
